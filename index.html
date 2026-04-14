@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>CR Folheados — Banho de Excelência</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-logo">
+    <img src="./imagen/logo.png" alt="CR Folhados"/>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#quem-somos">Quem Somos</a></li>
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <a href="https://wa.me/seunumeroaqui" target="_blank" class="nav-cta">WhatsApp</a>
+</nav>
+
+<section class="showcase" id="inicio">
+
+  <div class="slide slide-ouro ativo">
+    <div class="slide-bg slide-bg-ouro"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-content">
+      <div class="slide-tag"><span class="slide-tag-line"></span>Especialidade Premium</div>
+      <h1 class="slide-titulo">Banho de<br><em>Ouro</em></h1>
+      <div class="slide-linha"></div>
+      <p class="slide-descricao">Transformamos suas joias com banho de ouro 18k de alta durabilidade. Cada peça recebe atenção exclusiva e acabamento impecável.</p>
+      <a href="#servicos" class="slide-btn">Conheça o serviço</a>
+    </div>
+    <div class="slide-img-wrap">
+      <img src="imagen/colares-ouro.jpg" alt="Banho de Ouro" class="slide-foto foto-ouro"/>
+      <div class="slide-img-sombra sombra-ouro"></div>
+    </div>
+  </div>
+
+  <div class="slide slide-prata">
+    <div class="slide-bg slide-bg-prata"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-content">
+      <div class="slide-tag"><span class="slide-tag-line"></span>Acabamento Refinado</div>
+      <h1 class="slide-titulo">Banho de<br><em>Prata</em></h1>
+      <div class="slide-linha"></div>
+      <p class="slide-descricao">Prata 925 com durabilidade superior. Devolvemos o brilho original às suas peças com um processo técnico de excelência.</p>
+      <a href="#servicos" class="slide-btn">Conheça o serviço</a>
+    </div>
+    <div class="slide-img-wrap">
+      <img src="imagen/prata.jpg" alt="Banho de Prata" class="slide-foto foto-prata"/>
+      <div class="slide-img-sombra sombra-prata"></div>
+    </div>
+  </div>
+
+  <div class="slide slide-branco">
+    <div class="slide-bg slide-bg-branco"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-content">
+      <div class="slide-tag"><span class="slide-tag-line"></span>Nossa História</div>
+      <h1 class="slide-titulo">Tradição &<br><em>Confiança</em></h1>
+      <div class="slide-linha"></div>
+      <p class="slide-descricao">Anos de experiência em galvanoplastia. Cada pedido é tratado com exclusividade e rigoroso controle de qualidade.</p>
+      <a href="#quem-somos" class="slide-btn">Saiba mais</a>
+    </div>
+    <div class="slide-img-wrap">
+      <img src="imagen/tradicao.png" alt="Tradição CR Folhados" class="slide-foto foto-tradicao"/>
+      <div class="slide-img-sombra sombra-ouro"></div>
+    </div>
+  </div>
+
+  <button class="showcase-seta esq" onclick="trocarSlide(-1)">&#8249;</button>
+  <button class="showcase-seta dir" onclick="trocarSlide(1)">&#8250;</button>
+  <div class="showcase-dots">
+    <button class="showcase-dot ativo" onclick="irParaSlide(0)"></button>
+    <button class="showcase-dot" onclick="irParaSlide(1)"></button>
+    <button class="showcase-dot" onclick="irParaSlide(2)"></button>
+  </div>
+  <span class="showcase-num" id="showcase-num">01</span>
+  <div class="showcase-progress"><div class="showcase-progress-bar" id="progress-bar"></div></div>
+</section>
+
+<section id="quem-somos">
+  <div class="qs-texto reveal">
+    <div class="secao-tag">Quem Somos</div>
+    <h2>Excelência em cada<br><em>detalhe dourado</em></h2>
+    <p>Com anos de experiência no mercado de banho de joias, a <strong style="color:var(--ouro-claro)">CR Folheados</strong> consolidou-se como referência em qualidade e sofisticação.</p>
+    <p>Nossa trajetória é pautada pelo compromisso de devolver a vida e o luxo às suas peças favoritas, com processos modernos de galvanoplastia.</p>
+    <p>Cada pedido que chega em nossas mãos é tratado com exclusividade, passando por rigoroso controle de qualidade antes de ser devolvido ao cliente.</p>
+    <div class="qs-stats">
+      <div class="qs-stat"><span class="counter" data-target="500">0</span><span>Peças restauradas</span></div>
+      <div class="qs-stat"><span>18k</span><span>Ouro certificado</span></div>
+      <div class="qs-stat"><span>925</span><span>Prata pura</span></div>
+    </div>
+  </div>
+  <div class="qs-img reveal reveal-right">
+    <img src="https://daniloortiz1.github.io/mg-joias/imagem/ouro-corac.jpg" alt="Trabalho CR Folhados"/>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="servicos-header reveal">
+    <div class="secao-tag">O que fazemos</div>
+    <h2>Nossos Serviços</h2>
+  </div>
+  <div class="servicos-grid">
+    <div class="servico-card reveal" style="--delay:0s">
+      <img src="https://daniloortiz1.github.io/mg-joias/imagem/ouro-cor.jpg" alt="Banho de Ouro"/>
+      <div class="servico-card-overlay">
+        <span class="servico-num">01</span>
+        <h3 class="servico-nome">Banho de Ouro 18k</h3>
+        <p class="servico-desc">Alta durabilidade e brilho intenso para anéis, pulseiras, colares e muito mais.</p>
+        <div class="servico-linha"></div>
+      </div>
+    </div>
+    <div class="servico-card reveal" style="--delay:0.1s">
+      <img src="https://daniloortiz1.github.io/mg-joias/imagem/prata (1).jpg" alt="Banho de Prata"/>
+      <div class="servico-card-overlay">
+        <span class="servico-num">02</span>
+        <h3 class="servico-nome">Banho de Prata 925</h3>
+        <p class="servico-desc">Prata de alta pureza que devolve o brilho original às suas peças preferidas.</p>
+        <div class="servico-linha"></div>
+      </div>
+    </div>
+    <div class="servico-card reveal" style="--delay:0.2s">
+      <img src="https://daniloortiz1.github.io/mg-joias/imagem/rodinagem.jpg" alt="Rodinagem"/>
+      <div class="servico-card-overlay">
+        <span class="servico-num">03</span>
+        <h3 class="servico-nome">Rodinagem de Peças</h3>
+        <p class="servico-desc">Processo que garante brilho espelhado e proteção extra contra oxidação.</p>
+        <div class="servico-linha"></div>
+      </div>
+    </div>
+    <div class="servico-card reveal" style="--delay:0.3s">
+      <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=500&q=80" alt="Restauração"/>
+      <div class="servico-card-overlay">
+        <span class="servico-num">04</span>
+        <h3 class="servico-nome">Limpeza e Restauração</h3>
+        <p class="servico-desc">Recuperamos o valor e a beleza das suas joias com cuidado e precisão.</p>
+        <div class="servico-linha"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-section reveal">
+  <h2>Renove o brilho das<br><em>suas peças hoje</em></h2>
+  <p>Especialistas em banho de ouro e prata. Envie sua peça e receba-a transformada.</p>
+  <a href="https://wa.me/seunumeroaqui" target="_blank" class="cta-btn">Falar no WhatsApp</a>
+</div>
+
+<section id="contato">
+  <div class="contato-info reveal">
+    <div class="secao-tag">Fale Conosco</div>
+    <h2>Entre em<br>contato</h2>
+    <div class="contato-item">
+      <div class="contato-icone">📱</div>
+      <div class="contato-item-texto"><span>WhatsApp</span><span>(11) xxxxx-xxxx</span></div>
+    </div>
+    <div class="contato-item">
+      <div class="contato-icone">📧</div>
+      <div class="contato-item-texto"><span>E-mail</span><span>contato@email.com.br</span></div>
+    </div>
+    <div class="contato-item">
+      <div class="contato-icone">📍</div>
+      <div class="contato-item-texto"><span>Localização</span><span>São Paulo, SP</span></div>
+    </div>
+  </div>
+  <form class="contato-form reveal reveal-right" onsubmit="enviarForm(event)">
+    <input type="text" placeholder="Seu nome" required/>
+    <input type="tel" placeholder="WhatsApp"/>
+    <input type="email" placeholder="E-mail"/>
+    <textarea rows="4" placeholder="Descreva sua peça e o serviço desejado..."></textarea>
+    <button type="submit">Enviar mensagem</button>
+  </form>
+</section>
+
+<footer>
+  <div class="footer-logo">CR Folheados</div>
+  <p>© 2026 CR Folheados — Excelência em Banho</p>
+  <p>Desenvolvido por Danilo Ortiz</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
